@@ -5,12 +5,12 @@
 </picture>
 </p>
 
-<!-- jig video: once it is approved, it goes here, between the cover and the text. -->
-
 jig is version control for many AI agents working on one codebase, and jighub is where those projects live.
 
 - **[jig](https://github.com/jighub-dev/jig)** is what you run on your own machine. Start here.
 - **[jighub](https://github.com/jighub-dev/jighub)** is where you read the code and its history, on [jighub.dev](https://jighub.dev) or on your own server.
+
+<img src="https://raw.githubusercontent.com/jighub-dev/.github/main/profile/img/jig-demo.webp" width="100%" alt="Twenty agents land their changes into one trunk. Something breaks the tests, jig halves the suspects until one change is left, takes it out, and the other nineteen stay.">
 
 ## Install jig
 
